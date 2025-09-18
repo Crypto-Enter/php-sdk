@@ -1,0 +1,40 @@
+{
+  "name": "cryptoenter/tron-indexer-sdk",
+  "description": "PHP SDK for CryptoEnter Tron Indexer API (Guzzle-based)",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://cryptoenter.io",
+  "keywords": [
+    "tron",
+    "crypto",
+    "blockchain",
+    "sdk",
+    "api",
+    "guzzle",
+    "trc20",
+    "trx"
+  ],
+  "authors": [
+    {
+      "name": "CryptoEnter",
+      "email": "support@cryptoenter.io"
+    }
+  ],
+  "require": {
+    "php": ">=7.4",
+    "guzzlehttp/guzzle": "^7.8 || ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cryptoenter\\TronIndexer\\": "src/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^9.6"
+  },
+  "scripts": {
+    "test": "phpunit"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
